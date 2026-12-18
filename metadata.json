@@ -1,0 +1,6 @@
+{
+  "name": "Dra. Sara — Nutrição, Comportamento Alimentar & Bem-estar",
+  "description": "Experiência clínica moderna e futurista de nutrição funcional, educação alimentar e psicologia do comportamento alimentar da Dra. Sara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
